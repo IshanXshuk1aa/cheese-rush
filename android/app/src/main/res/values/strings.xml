@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CHEESE RUSH</string>
+    <string name="title_activity_main">CHEESE RUSH</string>
+    <string name="package_name">com.cheeserush.game</string>
+    <string name="custom_url_scheme">com.cheeserush.game</string>
+</resources>
